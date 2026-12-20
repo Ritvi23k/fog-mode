@@ -1,0 +1,24 @@
+{
+  "connections": [
+    {
+      "name": "Mathura", "label": "Tight change",
+      "input": {"mode":"offline","numbers":["12627","14211"],"dates":["2026-12-11","2026-12-13"],"origin":"AGC","via":"MTJ","board":"MTJ","to":"CHJ","minutes":15,"travel":0},
+      "expected": {"available":20,"margin":5,"predictedMargin":-22,"missProbability":0.602229,"extraTen":0.721141}
+    },
+    {
+      "name": "Kanpur", "label": "Walking time",
+      "input": {"mode":"offline","numbers":["19037","12226"],"dates":["2026-11-26","2026-11-27"],"origin":"PHD","via":"CNB","board":"CNB","to":"ON","minutes":15,"travel":0},
+      "expected": {"available":25,"margin":10,"predictedMargin":34,"missProbability":0.189634,"extraTen":0.358002},
+      "walks": {"10":0.167472,"25":0.358002}
+    },
+    {
+      "name": "Delhi", "label": "Across town",
+      "input": {"mode":"offline","numbers":["12957","13258"],"dates":["2026-12-15","2026-12-16"],"origin":"JP","via":"NDLS","board":"ANVT","to":"LKO","minutes":15,"travel":45},
+      "expected": {"available":365,"margin":305,"predictedMargin":308,"missProbability":0.001037}
+    }
+  ],
+  "single": {
+    "input":{"number":"12957","date":"2026-12-15","station":"NDLS"},
+    "expected":{"kind":"arrival","delay":4,"percent":[65,26,6,3],"time":"2026-12-16T07:34:00+05:30"}
+  }
+}

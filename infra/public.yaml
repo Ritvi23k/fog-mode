@@ -1,0 +1,31 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Resources:
+  Api:
+    Type: AWS::Serverless::HttpApi
+    Properties:
+      DefaultRouteSettings:
+        ThrottlingBurstLimit: 25
+        ThrottlingRateLimit: 6
+  Planner:
+    Type: AWS::Serverless::Function
+    Properties:
+      Runtime: python3.12
+      MemorySize: 1536
+      Timeout: 25
+      CodeUri: ../.aws-sam/v5/
+      Handler: public.serve
+      Environment:
+        Variables:
+          OPENBLAS_NUM_THREADS: '1'
+      Events:
+        Root:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Api, Path: '/', Method: ANY}
+        Routes:
+          Type: HttpApi
+          Properties: {ApiId: !Ref Api, Path: '/{proxy+}', Method: ANY}
+Outputs:
+  Link:
+    Value: !Sub 'https://${Api}.execute-api.${AWS::Region}.amazonaws.com/'
+

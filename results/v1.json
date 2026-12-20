@@ -1,0 +1,21 @@
+{
+  "revision": "3db278dd078a1d1f9965bcadd830d72c76f7f8dc",
+  "files": 12935,
+  "raw_rows": 204074293,
+  "arrival": {
+    "full_fit_rows": 97010114,
+    "eligible_trains": 12807,
+    "pre_dec_fit_rows": 70223555,
+    "winter_test_rows": 8286771,
+    "carry_mae": 6.319332101731784,
+    "pre_dec_model_mae": 5.1571948045668154
+  },
+  "departure": {
+    "full_fit_rows": 79683880,
+    "eligible_trains": 10646,
+    "pre_dec_fit_rows": 57321959,
+    "winter_test_rows": 6911119,
+    "carry_mae": 7.767804461187834,
+    "pre_dec_model_mae": 6.050005060934402
+  }
+}

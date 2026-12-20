@@ -1,0 +1,13 @@
+{
+  "fit_rows": 754954,
+  "test_rows": 82747,
+  "test_trains": 7147,
+  "unknown_train_rows": 2305,
+  "on_time_mae": 9.044061660766602,
+  "prior_median_mae": 4.788409233093262,
+  "origin_mae": 4.7408318519592285,
+  "full_rows": 1021140,
+  "eligible_trains": 10859,
+  "eligible_stations": 989,
+  "revision": "3db278dd078a1d1f9965bcadd830d72c76f7f8dc"
+}

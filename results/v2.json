@@ -1,0 +1,90 @@
+{
+  "revision": "3db278dd078a1d1f9965bcadd830d72c76f7f8dc",
+  "files": 12935,
+  "raw_rows": 204074293,
+  "full_pairs": [
+    90769586,
+    75482819
+  ],
+  "past_pairs": [
+    65794373,
+    54346493
+  ],
+  "winter_sample_mae": [
+    {
+      "halts": "1",
+      "target": "arrival",
+      "rows": 233275,
+      "carry": 6.682,
+      "recursive_v1": 5.601,
+      "direct_v2": 6.024
+    },
+    {
+      "halts": "1",
+      "target": "departure",
+      "rows": 193169,
+      "carry": 8.326,
+      "recursive_v1": 6.523,
+      "direct_v2": 6.742
+    },
+    {
+      "halts": "2-3",
+      "target": "arrival",
+      "rows": 145320,
+      "carry": 10.182,
+      "recursive_v1": 8.755,
+      "direct_v2": 8.944
+    },
+    {
+      "halts": "2-3",
+      "target": "departure",
+      "rows": 121383,
+      "carry": 12.162,
+      "recursive_v1": 9.825,
+      "direct_v2": 9.84
+    },
+    {
+      "halts": "4-7",
+      "target": "arrival",
+      "rows": 159483,
+      "carry": 15.555,
+      "recursive_v1": 13.629,
+      "direct_v2": 13.36
+    },
+    {
+      "halts": "4-7",
+      "target": "departure",
+      "rows": 137715,
+      "carry": 17.471,
+      "recursive_v1": 14.596,
+      "direct_v2": 14.125
+    },
+    {
+      "halts": "8+",
+      "target": "arrival",
+      "rows": 186617,
+      "carry": 29.35,
+      "recursive_v1": 27.071,
+      "direct_v2": 25.476
+    },
+    {
+      "halts": "8+",
+      "target": "departure",
+      "rows": 168671,
+      "carry": 31.181,
+      "recursive_v1": 27.848,
+      "direct_v2": 25.954
+    }
+  ],
+  "features": [
+    "hour",
+    "weekday",
+    "month",
+    "segment",
+    "km",
+    "distance_km",
+    "dwell",
+    "prev",
+    "halts_ahead"
+  ]
+}

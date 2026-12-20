@@ -1,0 +1,28 @@
+{
+  "revision": "3db278dd078a1d1f9965bcadd830d72c76f7f8dc",
+  "files": 12935,
+  "raw_rows": 204074293,
+  "eligible_events": 146604862,
+  "counts": [
+    96114667,
+    12106222,
+    11915071,
+    26468902
+  ],
+  "last_history_day": "2026-09-01",
+  "bands": [
+    "early_or_up_to_10",
+    "over_10_to_30",
+    "over_30_to_60",
+    "over_60"
+  ],
+  "experts": 67,
+  "temperature": 1.1500000000000001,
+  "catboost": "1.2.8",
+  "v4_source": "rebuilt V4",
+  "signature": "25a0ce8a80dbf168abad",
+  "seed": 517,
+  "iterations": 110,
+  "train_id": "e0946fbff030",
+  "source": "https://huggingface.co/datasets/jananisrik/indian-railways-runs"
+}
