@@ -1,6 +1,7 @@
 <div align="center">
   <img src="frontend/src/fog.svg" width="84" alt="">
   <h1>Fog Mode</h1>
+  <p><strong>Ritvik Suri · Tushit Datta · Mayank Garg</strong><br>Third-year EEE students at IIT (BHU) Varanasi</p>
   <p><strong>Will I make my next train?</strong></p>
   <p><a href="https://oo0lr8cpd6.execute-api.ap-southeast-2.amazonaws.com/"><strong>Open the public AWS demo</strong></a> · <a href="docs/Demo.md">90-second walkthrough</a> · <a href="docs/Submission.md">Submission write-up</a> · <a href="docs/gallery.md">All screenshots</a></p>
 </div>
@@ -194,5 +195,7 @@ python research/benchmark_v5.py backend/models/fog_offline_v5.zip
 | [docs](docs) | Submission, presentation script, evaluation notes and screenshots |
 
 ## Data and acknowledgements
+
+We used OpenAI Codex to help build and refine the interface, adapt the prediction code for AWS Lambda, write and run tests, deploy the public demo and prepare the documentation.
 
 The training data came from [jananisrik/indian-railways-runs](https://huggingface.co/datasets/jananisrik/indian-railways-runs). The full source archive is not bundled. RailRadar supplied recorded timestamps for the later evaluation. Font files use [DM Sans](DM-Sans-LICENSE). Fog Mode is an independent project. For travel decisions, confirm schedules and service availability with the railway.
